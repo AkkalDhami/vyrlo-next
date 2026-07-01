@@ -1,0 +1,54 @@
+{
+  "name": "@vyrlo/next",
+  "version": "1.0.0",
+  "description": "Vyrlo gives you structured logs, error tracking, request insights, and live log streaming with almost zero configuration, so you can spend more time building.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "clean": "rm -rf dist",
+    "build": "npm run clean && tsc",
+    "prepare": "npm run clean && npm run build",
+    "pub": "npm publish",
+    "typecheck": "tsc --noEmit"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/akkaldhami/vyrlo-next.git"
+  },
+  "keywords": [
+    "vyrlo",
+    "nextjs",
+    "next",
+    "logging",
+    "logger",
+    "error-tracking",
+    "observability",
+    "monitoring",
+    "telemetry",
+    "request-logging",
+    "structured-logging",
+    "analytics"
+  ],
+  "author": {
+    "name": "Akkal Dhami",
+    "github": "https://github.com/AkkalDhami",
+    "url": "https://www.akkal.com.np"
+  },
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/akkaldhami/vyrlo-next/issues"
+  },
+  "homepage": "https://vyrlo.vercel.app/docs/frameworks/nextjs",
+  "devDependencies": {
+    "@types/node": "^26.0.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3"
+  },
+  "peerDependencies": {
+    "react": "^19.2.7"
+  }
+}
